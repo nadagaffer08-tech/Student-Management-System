@@ -1,0 +1,103 @@
+body {
+    background-color: #f4f7f5;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* الهيدر */
+header {
+    background-color: #267653;
+    color: white;
+}
+
+header h1 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin: 0;
+}
+
+/* الكروت */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* العناوين */
+.section-title {
+    color: #267653;
+    font-weight: bold;
+    border-right: 4px solid #267653;
+    padding-right: 10px;
+}
+
+/* خانات الإدخال */
+.form-control {
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.form-control:focus {
+    border-color: #267653;
+    box-shadow: 0 0 0 0.15rem rgba(38, 118, 83, 0.15);
+}
+
+/* الأزرار */
+.btn {
+    padding: 11px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.btn-add {
+    background-color: #267653;
+    color: white;
+}
+
+.btn-add:hover {
+    background-color: #1c5d40;
+    color: white;
+}
+
+.btn-mercy {
+    background-color: #e5a63b;
+    color: white;
+}
+
+.btn-mercy:hover {
+    background-color: #c88a23;
+    color: white;
+}
+
+/* الجدول */
+.table thead {
+    background-color: #e5f1e9;
+    color: #267653;
+}
+
+.table th {
+    white-space: nowrap;
+}
+
+.table td {
+    padding: 13px;
+}
+
+/* التقرير */
+.report-item {
+    background-color: #e8f5ec;
+    border-right: 4px solid #267653;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+}
+
+/* الأخطاء */
+#errorBox {
+    color: #dc3545;
+    font-weight: bold;
+}
